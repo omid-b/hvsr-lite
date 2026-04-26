@@ -1,5 +1,5 @@
 """
-hvsr-lite: Fast, reproducible HVSR processing for dense nodal arrays
+hvsr_lite: Fast, reproducible HVSR processing for dense nodal arrays
 
 A Python package for Horizontal-to-Vertical Spectral Ratio (HVSR) analysis
 designed for large nodal arrays, with batch-oriented workflows, SESAME-inspired

@@ -3,7 +3,7 @@ requires = ["setuptools>=45", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "hvsr-lite"
+name = "hvsr_lite"
 version = "0.1.0"
 authors = [
     {name = "Shihao Yuan", email = "syuan@mines.edu"},
@@ -40,13 +40,12 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/Shihao-Yuan/hvsr-lite"
-Repository = "https://github.com/Shihao-Yuan/hvsr-lite"
-Issues = "https://github.com/Shihao-Yuan/hvsr-lite/issues"
+Homepage = "https://github.com/Shihao-Yuan/hvsr_lite"
+Repository = "https://github.com/Shihao-Yuan/hvsr_lite"
+Issues = "https://github.com/Shihao-Yuan/hvsr_lite/issues"
 
 [tool.setuptools.packages.find]
-where = ["."]
-include = ["hvsr_lite*"]
+where = ["src"]
 
 [tool.black]
 line-length = 88

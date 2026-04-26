@@ -1,4 +1,4 @@
-# hvsr-lite
+# hvsr_lite
 
 **Minimal HVSR (Horizontal-to-Vertical Spectral Ratio) analysis for seismic data**
 
@@ -19,8 +19,8 @@ A Python package for HVSR computation, supporting both single-station analysis a
 Install from source:
 
 ```bash
-git clone https://github.com/Shihao-Yuan/hvsr-lite.git
-cd hvsr-lite
+git clone https://github.com/Shihao-Yuan/hvsr_lite.git
+cd hvsr_lite
 python -m pip install .
 ```
 

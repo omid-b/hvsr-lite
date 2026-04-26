@@ -1,5 +1,5 @@
 """
-Utility functions for hvsr-lite notebooks and examples.
+Utility functions for hvsr_lite notebooks and examples.
 
 Author: Shihao Yuan (syuan@mines.edu)
 
@@ -14,7 +14,7 @@ from obspy import Stream
 
 def stream_to_dict(st: Stream) -> dict:
     """
-    Convert an ObsPy Stream to dictionary format for hvsr-lite.
+    Convert an ObsPy Stream to dictionary format for hvsr_lite.
     
     Parameters
     ----------
